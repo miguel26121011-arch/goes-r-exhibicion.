@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exhibición Satélite GOES-R</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #0b0f19;
+            color: #f3f4f6;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        header {
+            background: linear-gradient(180deg, #1e293b 0%, #0b0f19 100%);
+            width: 100%;
+            text-align: center;
+            padding: 40px 20px;
+            box-sizing: border-box;
+        }
+        h1 {
+            color: #38bdf8;
+            margin: 0 0 10px 0;
+            font-size: 2.5rem;
+        }
+        p.subtitle {
+            color: #94a3b8;
+            font-size: 1.2rem;
+            margin: 0;
+        }
+        .container {
+            max-width: 800px;
+            width: 90%;
+            padding: 20px 0;
+        }
+        .card {
+            background-color: #1e293b;
+            border-radius: 12px;
+            padding: 25px;
+            margin-bottom: 20px;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.5);
+            border-left: 5px solid #38bdf8;
+        }
+        h2 {
+            color: #38bdf8;
+            margin-top: 0;
+        }
+        ul {
+            padding-left: 20px;
+            line-height: 1.6;
+        }
+        li {
+            margin-bottom: 10px;
+        }
+        footer {
+            margin-top: 40px;
+            padding: 20px;
+            color: #64748b;
+            font-size: 0.9rem;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Satélite GOES-R</h1>
+        <p class="subtitle">Tecnología de Vanguardia en Órbita Geoestacionaria</p>
+    </header>
+
+    <div class="container">
+        
+        <div class="card">
+            <h2>Especificaciones Técnicas</h2>
+            <ul>
+                <li><strong>Tipo de Órbita:</strong> Geoestacionaria (GEO)</li>
+                <li><strong>Altitud Operativa:</strong> 35,786 km</li>
+                <li><strong>Cobertura:</strong> Hemisferio Occidental (América y océanos adyacentes)</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h2>Impacto y Función Social</h2>
+            <p>El GOES-R actúa como un centinela meteorológico crucial para la región, encargándose de:</p>
+            <ul>
+                <li><strong>Alertas Tempranas:</strong> Monitoreo en tiempo real de tormentas tropicales y huracanes.</li>
+                <li><strong>Mapeo de Rayos:</strong> Detección instantánea de actividad eléctrica para predecir tiempo severo.</li>
+                <li><strong>Búsqueda y Rescate:</strong> Retransmisión de señales de emergencia mediante el sistema SARSAT.</li>
+            </ul>
+        </div>
+
+    </div>
+
+    <footer>
+        <p>Exhibición Científica • Junio 2026</p>
+    </footer>
+
+</body>
+</html>
